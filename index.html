@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fábrica de Pasta Americana</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Inter,Arial,sans-serif;
+}
+
+body{
+background:#ffffff;
+color:#222;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+border-bottom:1px solid #eee;
+position:sticky;
+top:0;
+background:white;
+}
+
+header h1{
+font-size:22px;
+font-weight:600;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:#555;
+font-weight:500;
+}
+
+nav a:hover{
+color:#000;
+}
+
+/* HERO */
+
+.hero{
+height:420px;
+background:url("https://images.unsplash.com/photo-1551183053-bf91a1d81141") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:42px;
+background:rgba(0,0,0,0.5);
+padding:15px 30px;
+border-radius:8px;
+}
+
+/* MAIN */
+
+.container{
+max-width:900px;
+margin:auto;
+padding:60px 20px;
+}
+
+.card{
+border:1px solid #eee;
+border-radius:12px;
+padding:30px;
+margin-bottom:30px;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+/* HORARIOS */
+
+.schedule li{
+list-style:none;
+padding:6px 0;
+border-bottom:1px solid #eee;
+}
+
+/* BOTONES */
+
+.buttons{
+margin-top:20px;
+}
+
+.btn{
+display:inline-block;
+padding:10px 16px;
+border-radius:8px;
+margin-right:8px;
+text-decoration:none;
+font-size:14px;
+}
+
+.call{
+background:#2ecc71;
+color:white;
+}
+
+.map{
+background:#3498db;
+color:white;
+}
+
+.instagram{
+background:#e1306c;
+color:white;
+}
+
+/* CONTACTO */
+
+.contact p{
+margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+border-top:1px solid #eee;
+margin-top:50px;
+color:#777;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:700px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero h2{
+font-size:28px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Locales Montevideo</h1>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+<a href="#locales">Locales</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+<h2>Fábrica de Pasta Americana</h2>
+
+</section>
+
+<section class="container" id="locales">
+
+<div class="card">
+
+<h3>Información</h3>
+
+<div class="grid">
+
+<div>
+
+<p><b>Dirección</b></p>
+<p>
+Av. Gral Rivera 3118<br>
+11300 Montevideo<br>
+Departamento de Montevideo
+</p>
+
+</div>
+
+<div>
+
+<p><b>Teléfono</b></p>
+<p>2622 7090</p>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<a class="btn call" href="tel:26227090">
+Llamar
+</a>
+
+<a class="btn map"
+href="https://maps.google.com/?q=Av+Gral+Rivera+3118+Montevideo"
+target="_blank">
+Google Maps
+</a>
+
+<a class="btn instagram"
+href="https://instagram.com/pastas.la.americana"
+target="_blank">
+Instagram
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>Horarios</h3>
+
+<ul class="schedule">
+
+<li>Domingo — 9:00 a 14:30</li>
+<li>Lunes — Cerrado</li>
+<li>Martes — 9:00 a 17:00</li>
+<li>Miércoles — 9:00 a 17:00</li>
+<li>Jueves — 9:00 a 17:00</li>
+<li>Viernes — 9:00 a 17:00</li>
+<li>Sábado — 9:00 a 14:30</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Sobre el local</h3>
+
+<p>
+
+La Fábrica de Pasta Americana es un comercio tradicional de Montevideo
+especializado en pasta fresca artesanal. Se encuentra en Pocitos y ofrece
+productos para llevar como ravioles, tallarines y otras pastas caseras.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="container contact" id="contacto">
+
+<div class="card">
+
+<h3>Contacto</h3>
+
+<p><b>Teléfono:</b> 2622 7090</p>
+
+<p><b>WhatsApp:</b></p>
+
+<a class="btn call"
+href="https://wa.me/59826227090"
+target="_blank">
+Enviar mensaje
+</a>
+
+<p style="margin-top:20px;"><b>Instagram:</b></p>
+
+<a class="btn instagram"
+href="https://instagram.com/pastas.la.americana"
+target="_blank">
+Ver Instagram
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Directorio de Locales Uruguay
+
+</footer>
+
+</body>
+</html>
